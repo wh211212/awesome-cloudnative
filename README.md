@@ -591,6 +591,7 @@
 - Monitoring
 
   CNCF Member Products/Projects 
+  - [KubeStellar Console](https://console.kubestellar.io) - Open source AI-powered multi-cluster Kubernetes dashboard with real-time observability, GPU monitoring, and 20+ CNCF integrations. CNCF Sandbox (Apache 2.0).
   - [Prometheus](https://prometheus.io/) - The Prometheus monitoring system and time series database.
   - [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/) - Amazon Web Services provides information technology infrastructure services to businesses in the form of web services.
   - [Datadog](https://www.datadoghq.com/) - Datadog offers a cloud-scale monitoring service.
