@@ -594,6 +594,7 @@
   - [Prometheus](https://prometheus.io/) - The Prometheus monitoring system and time series database.
   - [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/) - Amazon Web Services provides information technology infrastructure services to businesses in the form of web services.
   - [Datadog](https://www.datadoghq.com/) - Datadog offers a cloud-scale monitoring service.
+  - [Middleware](https://middleware.io/) - Middleware offers a full-stack observability and monitoring platform.
   - [Dynatrace](https://www.dynatrace.com/) - Dynatrace transform how Web and non-Web business-critical applications are monitored, managed, and optimized throughout their lifecycle.
   - [Google Stackdriver](https://cloud.google.com/stackdriver/) - Google is a multinational corporation that is specialized in internet-related services and products.  
   - [Grafana](https://grafana.com/) - The tool for beautiful monitoring and metric analytics & dashboards for Graphite, InfluxDB & Prometheus & More
