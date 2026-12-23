@@ -64,7 +64,6 @@
 	- [Ensono](https://www.ensono.com) - Complete hybrid IT services – from cloud to mainframe. Operate for today. Optimize for tomorrow.
 	- [Dellemc](https://www.dellemc.com/) - Dell EMC is a powerful part of Dell Technologies' commitment to your transformation
 	- [Hpe](https://www.hpe.com/us/en/solutions/cloud.html) - Hybrid Cloud Solutions
-	- [Scalr](https://www.scalr.com/) - The Hybrid Cloud Management Platform
 	- [IBM Z hybrid cloud](https://www.ibm.com/it-infrastructure/z/capabilities/hybrid-cloud)	
 	- [Rackspace Hybrid Cloud](https://www.rackspace.com/cloud/hybrid)	
 	- [Microsoft Hybrid Cloud](https://azure.microsoft.com/en-us/overview/hybrid-cloud/)	
@@ -113,6 +112,7 @@
 	- [Kubicorn](http://kubicorn.io/) - Create, manage, snapshot, and scale Kubernetes infrastructure in the public cloud.
 	- [ManageIQ](http://manageiq.org/) - Discover, Optimize, and Control your Hybrid IT
 	- [Terraform](https://www.terraform.io/) - Write, Plan, and Create Infrastructure as Code
+	- [Scalr](https://scalr.com) - Scalr is a drop-in upgrade to Terraform Cloud.
   
 - [Key Management](https://en.wikipedia.org/wiki/Key_management)
   > Key management is the name of management of cryptographic keys in a cryptosystem.
